@@ -1,0 +1,46 @@
+# JOURNAL_PROMPTS.md : journal de prompts
+
+> Livrable obligatoire : mes 10 meilleurs prompts et 5 échecs analysés.
+> Pour chaque étape importante, je note : le prompt initial, le résultat obtenu, le problème rencontré, le prompt amélioré, le résultat final et comment je l'ai vérifié.
+> Je ne note JAMAIS de secret (mot de passe, clé d'API) dans ce journal.
+
+## Modèle d'entrée (à copier pour chaque étape)
+
+### Étape X : titre
+- Date et outil utilisé (Bolt / VS Code + Copilot) :
+- Prompt initial :
+- Résultat obtenu :
+- Problème rencontré :
+- Prompt amélioré :
+- Résultat final :
+- Comment je l'ai vérifié (test, capture, commande) :
+- Commit associé :
+
+---
+
+## Entrées
+
+(à compléter au fil du projet)
+
+---
+
+## Schéma de la base de données (étape 8)
+Après relecture et correction du schéma proposé par l'IA, je le documente ici :
+- Tables et colonnes :
+- Règles RLS (lecture publique du contenu publié, écriture réservée à l'administrateur) :
+- Buckets de stockage et leurs règles :
+- Corrections que j'ai apportées au schéma proposé :
+
+---
+
+## Synthèse finale
+
+### Mes 10 meilleurs prompts
+| # | Étape | Prompt | Pourquoi il a bien fonctionné |
+|---|---|---|---|
+| 1 | | | |
+
+### Mes 5 échecs analysés
+| # | Étape | Ce qui s'est mal passé | Cause | Comment je l'ai corrigé | Ce que je ferai différemment |
+|---|---|---|---|---|---|
+| 1 | | | | | |
